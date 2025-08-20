@@ -1,0 +1,15 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/elaineli/CSES/1672'
+relocations:
+  - { offset: 0x16E6C, size: 0x8, addend: 0x0, symName: __ZStL8__ioinit, symObjAddr: 0x66645, symBinAddr: 0x100002000, symSize: 0x0 }
+  - { offset: 0x16F7D, size: 0x8, addend: 0x0, symName: _dist, symObjAddr: 0x66660, symBinAddr: 0x100002020, symSize: 0x0 }
+  - { offset: 0x17133, size: 0x8, addend: 0x0, symName: __GLOBAL__sub_I_1672.cpp, symObjAddr: 0x56F, symBinAddr: 0x100000D0D, symSize: 0xB }
+  - { offset: 0x1714A, size: 0x8, addend: 0x0, symName: __Z41__static_initialization_and_destruction_0v, symObjAddr: 0x536, symBinAddr: 0x100000CD4, symSize: 0x39 }
+  - { offset: 0x1716D, size: 0x8, addend: 0x0, symName: __ZSt9__fill_a1IPxxEN9__gnu_cxx11__enable_ifIXsrSt11__is_scalarIT0_E7__valueEvE6__typeET_S8_RKS4_, symObjAddr: 0x4F9, symBinAddr: 0x100000C99, symSize: 0x3B }
+  - { offset: 0x171D7, size: 0x8, addend: 0x0, symName: __ZSt8__fill_aIPxxEvT_S1_RKT0_, symObjAddr: 0x4CB, symBinAddr: 0x100000C6B, symSize: 0x2E }
+  - { offset: 0x17231, size: 0x8, addend: 0x0, symName: __ZSt3maxIxERKT_S2_S2_, symObjAddr: 0x4A0, symBinAddr: 0x100000C40, symSize: 0x2B }
+  - { offset: 0x17272, size: 0x8, addend: 0x0, symName: __ZSt3minIxERKT_S2_S2_, symObjAddr: 0x475, symBinAddr: 0x100000C15, symSize: 0x2B }
+  - { offset: 0x172B3, size: 0x8, addend: 0x0, symName: __ZSt4fillIPxxEvT_S1_RKT0_, symObjAddr: 0x447, symBinAddr: 0x100000BE7, symSize: 0x2E }
+  - { offset: 0x17315, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x1000007A0, symSize: 0x447 }
+...
